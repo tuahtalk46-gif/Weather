@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Info</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="src/styles/variables.css">
+    <link rel="stylesheet" href="src/styles/global.css">
+    
+</head>
+<body>
+    <header class="app-header">
+        <div class="container header-container">
+            <a href="/" class="logo" data-link>
+                <i class="ti ti-device-tv"></i>
+                <span>Anime Info</span>
+            </a>
+            <nav class="main-nav">
+                <a href="/search" class="nav-link" data-link>Search</a>
+                <a href="/seasonal" class="nav-link" data-link>Seasonal</a>
+                <a href="/top" class="nav-link" data-link>Top Ranked</a>
+            </nav>
+            <button id="theme-toggle" class="icon-button" aria-label="Toggle dark mode">
+                <i class="ti ti-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main id="app-root" class="container">
+        <!-- Content will be injected here by the router -->
+    </main>
+
+    <!-- Main Entry Point -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>
